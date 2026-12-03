@@ -12,34 +12,34 @@ I'm on my way to becoming a real developer...
 
 <!--START_SECTION:waka-->
 
-**2026-12-01 (UTC+8)**
+**2026-12-03 (UTC+8)**
 
-**Coding time** 9h 25m · **Total tokens** 433,899,850
+**Coding time** 9h 42m · **Total tokens** 200,293,613
 
 **Languages**
 
 | Language | Time | Share |
 | --- | ---: | :--- |
-| TypeScript | 2h 34m | `███░░░░░░░░░` 27.4% |
-| GDScript3 | 2h 05m | `███░░░░░░░░░` 22.1% |
-| Other | 1h 38m | `██░░░░░░░░░░` 17.5% |
-| Vue | 48m | `█░░░░░░░░░░░` 8.5% |
-| Kotlin | 28m | `█░░░░░░░░░░░` 5.1% |
-| Remaining | 1h 49m | `██░░░░░░░░░░` 19.4% |
+| Other | 6h 52m | `████████░░░░` 70.8% |
+| TypeScript | 1h 15m | `██░░░░░░░░░░` 13.0% |
+| Markdown | 36m | `█░░░░░░░░░░░` 6.2% |
+| Vue | 16m | `█░░░░░░░░░░░` 2.8% |
+| YAML | 15m | `█░░░░░░░░░░░` 2.6% |
+| Remaining | 26m | `█░░░░░░░░░░░` 4.6% |
 
 **Editors**
 
 | Editor | Time | Share |
 | --- | ---: | :--- |
-| Codex Vscode | 4h 56m | `██████░░░░░░` 52.4% |
-| VS Code | 3h 23m | `████░░░░░░░░` 35.9% |
-| WebStorm | 1h 00m | `█░░░░░░░░░░░` 10.6% |
-| Cursor Agent | 5m | `█░░░░░░░░░░░` 1.0% |
+| VS Code | 5h 04m | `██████░░░░░░` 52.2% |
+| Codex Vscode | 3h 40m | `█████░░░░░░░` 37.8% |
+| WebStorm | 46m | `█░░░░░░░░░░░` 8.0% |
+| Cursor | 12m | `█░░░░░░░░░░░` 2.1% |
 
 **AI usage by reported label**
 
 | AI label | Total tokens | Share |
 | --- | ---: | :--- |
-| GPT | 433,899,850 | `████████████` 100.0% |
+| GPT | 200,293,613 | `████████████` 100.0% |
 
 <!--END_SECTION:waka-->
