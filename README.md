@@ -12,33 +12,31 @@ I'm on my way to becoming a real developer...
 
 <!--START_SECTION:waka-->
 
-**2026-12-30 (UTC+8)**
+**2026-12-31 (UTC+8)**
 
-**Coding time** 11h 32m · **Total tokens** 709,916,955
+**Coding time** 6h 07m · **Total tokens** 195,045,445
 
 **Languages**
 
 | Language | Time | Share |
 | --- | ---: | :--- |
-| Markdown | 3h 00m | `███░░░░░░░░░` 26.0% |
-| Other | 2h 54m | `███░░░░░░░░░` 25.2% |
-| JavaScript | 2h 06m | `██░░░░░░░░░░` 18.3% |
-| TypeScript | 1h 34m | `██░░░░░░░░░░` 13.7% |
-| HTML | 40m | `█░░░░░░░░░░░` 5.9% |
-| Remaining | 1h 15m | `█░░░░░░░░░░░` 10.9% |
+| Other | 2h 41m | `█████░░░░░░░` 43.9% |
+| Markdown | 1h 24m | `███░░░░░░░░░` 23.1% |
+| JavaScript | 1h 03m | `██░░░░░░░░░░` 17.3% |
+| TypeScript | 55m | `██░░░░░░░░░░` 15.1% |
+| YAML | 2m | `█░░░░░░░░░░░` 0.6% |
 
 **Editors**
 
 | Editor | Time | Share |
 | --- | ---: | :--- |
-| VS Code | 9h 31m | `██████████░░` 82.6% |
-| Codex Vscode | 1h 59m | `██░░░░░░░░░░` 17.3% |
-| Codex Exec | < 1m | `█░░░░░░░░░░░` 0.1% |
+| VS Code | 3h 41m | `███████░░░░░` 60.3% |
+| Codex Vscode | 2h 26m | `█████░░░░░░░` 39.7% |
 
 **AI usage by reported label**
 
 | AI label | Total tokens | Share |
 | --- | ---: | :--- |
-| GPT | 709,916,955 | `████████████` 100.0% |
+| GPT | 195,045,445 | `████████████` 100.0% |
 
 <!--END_SECTION:waka-->
